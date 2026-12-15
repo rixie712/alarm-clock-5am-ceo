@@ -1,6 +1,6 @@
 import os
 
-# Alarm clock text at 5 a.m., first draft CEO/intern contrast, ends with a period.
+# Alarm clock text at 5 a.m., revised CEO/intern contrast, ends with a period.
 ENTRY = "5:00 a.m. Rise and shine, coward. You set me like a CEO but hit snooze like an unpaid intern. We both know who runs this house."
 
 
